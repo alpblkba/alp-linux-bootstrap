@@ -1,7 +1,7 @@
 ca-certificates=2026.2.92_v9.0.319-90.3.el9_8
 curl=7.76.1-44.el9_9.1
 wget=1.21.1-11.el9_8
-git=Fast-1.el9
+git=Fast-1.el9_9
 gnupg2=2.3.3-5.el9_7
 redhat-lsb-core=unknown
 unzip=6.0-60.el9_8
