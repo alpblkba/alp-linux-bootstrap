@@ -1,4 +1,4 @@
-ca-certificates=2026.2.92_v9.0.319-2.fc45
+ca-certificates=2026.2.94_v10.0.405-1.fc45
 curl=8.21.0-13.fc45
 wget=unknown
 git=Fast-1.fc45
