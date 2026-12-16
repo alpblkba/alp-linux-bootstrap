@@ -1,7 +1,7 @@
 ca-certificates=20261020-r0
 bash=5.3.9-r2
 bash-completion=2.18.0-r0
-curl=8.23.0-r0
+curl=8.24.0-r0
 wget=1.25.0-r3
 git=2.56.1-r0
 gnupg=2.5.22-r0
